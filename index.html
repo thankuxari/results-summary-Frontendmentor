@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <!-- displays site properly based on user's device -->
+
+        <link
+            rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="./assets/images/favicon-32x32.png"
+        />
+
+        <link rel="stylesheet" href="./styles.css" />
+
+        <title>Frontend Mentor | Results summary component</title>
+
+        <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+        <style>
+            .attribution {
+                font-size: 11px;
+                text-align: center;
+            }
+            .attribution a {
+                color: hsl(228, 45%, 44%);
+            }
+        </style>
+    </head>
+    <body>
+        <div class="result-wrapper">
+            <div class="left-container">
+                <h3>Your Result</h3>
+                <div class="percentage-container">
+                    <h4>
+                        <span>76</span> <br />
+                        of 100
+                    </h4>
+                </div>
+                <h2>Great</h2>
+                <p>
+                    You scored higher than 65% of the people who have taken
+                    <br />
+                    these tests.
+                </p>
+            </div>
+            <div class="right-container">
+                <h3>Summary</h3>
+                <div class="attributes-container">
+                    <div class="reaction row">
+                        <div class="text-container">
+                            <img
+                                src="./assets/images/icon-reaction.svg"
+                                atl="reaction icon"
+                            />
+                            Reaction
+                        </div>
+                        <div class="score-container"><span>80</span> / 100</div>
+                    </div>
+                    <div class="memory row">
+                        <div class="text-container">
+                            <img
+                                src="./assets/images/icon-memory.svg"
+                                alt="memory icon"
+                            />
+                            Memory
+                        </div>
+                        <div class="score-container"><span>92</span> / 100</div>
+                    </div>
+                    <div class="verbal row">
+                        <div class="text-container">
+                            <img
+                                src="./assets/images/icon-verbal.svg"
+                                alt="verbal icon"
+                            />
+                            Verbal
+                        </div>
+                        <div class="score-container"><span>61</span> / 100</div>
+                    </div>
+                    <div class="visual row">
+                        <div class="text-container">
+                            <img
+                                src="./assets/images/icon-visual.svg"
+                                alt="visual icon"
+                            />
+                            Visual
+                        </div>
+                        <div class="score-container"><span>72</span> / 100</div>
+                    </div>
+                </div>
+                <button>Continue</button>
+            </div>
+        </div>
+
+        <div class="attribution">
+            Challenge by
+            <a
+                href="https://www.frontendmentor.io?ref=challenge"
+                target="_blank"
+                >Frontend Mentor</a
+            >. Coded by <a href="#">thankuxari</a>.
+        </div>
+    </body>
+</html>
